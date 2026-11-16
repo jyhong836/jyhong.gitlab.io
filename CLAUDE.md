@@ -32,6 +32,8 @@ The theme must be present at `themes/junyuan-academic-theme/` (clone it manually
 
 ## Adding a Publication
 
+**These pages are not the source of truth for publication metadata.** Since 16 Nov 2026 the lab site's `../costa-nus.github.io/data/publications.js` is canonical for title, authors, venue and date. Add or correct a paper there first, then bring this page into line with the `sync-publications` skill in that repo (`python3 .claude/skills/sync-publications/scripts/sync.py`, then `--write`). Do not fix a venue or title here alone. This page still owns what the lab site lacks: abstract, summary, the full `publication` venue name, `publication_types`, `author_notes`, links and tags.
+
 Each publication lives in `content/publication/<folder>/index.md`. Use an existing publication (e.g., `2025seal/index.md`) as a template. Key frontmatter fields:
 
 - `authors` — Use `admin` for the site owner (links to profile automatically)
