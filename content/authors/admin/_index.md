@@ -80,14 +80,6 @@ email: "jyhong@nus.edu.sg"
 highlight_name: yes
 
 news:
-  - date: 12/2026
-    icon: fa-comment
-    highlight: false
-    content: One paper ([Revisiting LLMs as Context Engineers](/publication/2026lcebench)) is accepted to ICLR 2027.
-  - date: 12/2026
-    icon: fa-comments
-    highlight: false
-    content: I joined the panel discussion at the [InfPriv workshop](https://beyond-private-training.ai.studio/) at NeurIPS 2026.
   - date: 10/2026
     icon: fa-award
     highlight: true
